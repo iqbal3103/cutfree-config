@@ -14,5 +14,6 @@
   "latestVersion": "5.2.1",
   "updateUrl": "",
   "remoteChangelog": [],
-  "feedbackEndpointUrl": "https://script.google.com/macros/s/AKfycbyBhLZ8aj5_cd56ngIE9oEYuhxG1trHMCAXdImk8AH2bDrz_N1usWfAXjsShkmeBkStdg/exec"
+  "feedbackEndpointUrl": "https://script.google.com/macros/s/AKfycbyBhLZ8aj5_cd56ngIE9oEYuhxG1trHMCAXdImk8AH2bDrz_N1usWfAXjsShkmeBkStdg/exec",
+  "donationEndpointUrl": "https://script.google.com/macros/s/AKfycbxIHbSI-ifZNytjQJSjwk2fA5uDLknwtcLoJrUuFjErgAgE1eZLzY7KNF51ejo0DED5dg/exec"
 }
