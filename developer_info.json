@@ -11,8 +11,8 @@
   "tiktokUrl": "",
   "youtubeUrl": "",
   "donateUrl": "",
-  "latestVersion": "9.5.0",
-  "minRequiredVersion": "8.8.8",
+  "latestVersion": "6.5.0",
+  "minRequiredVersion": "6.0.0",
   "updateUrl": "https://github.com/iqbal3103/cutfree-config/releases/download/v6.5.0/CutFree-v6.5.0-release.apk",
   "remoteChangelog": [
     "Fitur baru A...",
