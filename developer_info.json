@@ -15,5 +15,6 @@
   "updateUrl": "",
   "remoteChangelog": [],
   "feedbackEndpointUrl": "https://script.google.com/macros/s/AKfycbyBhLZ8aj5_cd56ngIE9oEYuhxG1trHMCAXdImk8AH2bDrz_N1usWfAXjsShkmeBkStdg/exec",
-  "donationEndpointUrl": "https://script.google.com/macros/s/AKfycbwS-car74y_LsyoNHeAMlFg-ATo2pj9PjsyJY19sNfQDyaAQsLTdXK9IPWKVGojcybN9g/exec"
+  "donationEndpointUrl": "https://script.google.com/macros/s/AKfycbwS-car74y_LsyoNHeAMlFg-ATo2pj9PjsyJY19sNfQDyaAQsLTdXK9IPWKVGojcybN9g/exec",
+  "showDonationButton": false
 }
