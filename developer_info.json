@@ -12,8 +12,9 @@
   "youtubeUrl": "",
   "donateUrl": "",
   "latestVersion": "7.0.1",
-  "minRequiredVersion": "7.0.1",
-  "updateUrl": "https://drive.google.com/drive/folders/1DZCmrTSt4POBYxDWdArTqE7wIEWo3Cqs?usp=sharing",
+  "updateUrl": "https://cutfree.my.id",
+  "driveUrl": "https://drive.google.com/drive/folders/1DZCmrTSt4POBYxDWdArTqE7wIEWo3Cqs?usp=sharing",
+  "playStoreUrl": "",
   "remoteChangelog": [
     "Ukuran APK jauh lebih ringan (~29 MB) tanpa mengurangi fitur AI apa pun.",
     "Perbaikan Force Close saat berpindah dari Overlay Video Kroma ke menu Animasi/lainnya.",
