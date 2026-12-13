@@ -11,15 +11,14 @@
   "tiktokUrl": "",
   "youtubeUrl": "",
   "donateUrl": "",
-  "latestVersion": "7.0.0",
-  "minRequiredVersion": "7.0.0",
+  "latestVersion": "7.0.1",
+  "minRequiredVersion": "7.0.1",
   "updateUrl": "https://drive.google.com/drive/folders/1DZCmrTSt4POBYxDWdArTqE7wIEWo3Cqs?usp=sharing",
-    "remoteChangelog": [
-    "Animasi loading Logo CutFree Air baru di seluruh aplikasi & indikator multi-tugas.",
-    "Ekspor Video Overlay (PiP) 10x–30x lebih cepat, bergerak mulus, dan bebas beku.",
-    "Perbaikan bug Video Overlay hilang saat Motion Track + Kunci Kroma aktif bersamaan.",
-    "Tombol Preview Video (▶) di galeri pemilih media & dialog Ekspor 100% multi-bahasa.",
-    "Sinkronisasi penuh BGM, Filter & Color Grading berwaktu antara preview dan ekspor."
+  "remoteChangelog": [
+    "Ukuran APK jauh lebih ringan (~29 MB) tanpa mengurangi fitur AI apa pun.",
+    "Perbaikan Force Close saat berpindah dari Overlay Video Kroma ke menu Animasi/lainnya.",
+    "Dukungan penuh Multi-Overlay (2+ Video & Foto+Video): semua tampil, bisa diklik, digeser, dan diubah ukuran.",
+    "Ekspor hemat decoder untuk banyak overlay video sekaligus + Volume & Efek Suara tetap terekspor pada klip Slow-Mo/Stabilkan."
   ],
   "feedbackEndpointUrl": "https://script.google.com/macros/s/AKfycbyBhLZ8aj5_cd56ngIE9oEYuhxG1trHMCAXdImk8AH2bDrz_N1usWfAXjsShkmeBkStdg/exec",
   "donationEndpointUrl": "https://script.google.com/macros/s/AKfycbwS-car74y_LsyoNHeAMlFg-ATo2pj9PjsyJY19sNfQDyaAQsLTdXK9IPWKVGojcybN9g/exec",
