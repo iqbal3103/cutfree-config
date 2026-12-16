@@ -11,18 +11,20 @@
   "tiktokUrl": "",
   "youtubeUrl": "",
   "donateUrl": "",
-  "latestVersion": "7.0.1",
-  "minRequiredVersion": "",
+   "latestVersion": "0.1-beta",
+  "latestVersionCode": 32,
+  "minRequiredVersion": "0.1-beta",
   "updateUrl": "https://cutfree.my.id",
   "vpsDownloadUrl": "",
   "driveUrl": "https://drive.google.com/drive/folders/1DZCmrTSt4POBYxDWdArTqE7wIEWo3Cqs?usp=sharing",
   "playStoreUrl": "",
-  "remoteChangelog": [
-    "Ukuran APK jauh lebih ringan (~29 MB) dengan seluruh fitur tetap lengkap.",
-    "Perbaikan Force Close saat berpindah dari Overlay Video Kroma ke menu Animasi.",
-    "Dukungan banyak overlay (video & foto) sekaligus — semua bisa diklik, digeser, dan diatur ukurannya di preview.",
-    "Ekspor lebih stabil untuk proyek dengan banyak overlay video, plus Volume & Efek Suara tetap ikut terekspor."
-  ],
+  "changelogHighlights": [
+    "Akses Penuh Aset Lokal: Impor Font (.ttf/.otf), Impor 3D LUT (.cube), Koleksi SFX Saya, serta Impor & Ekspor subtitle (.srt).",
+    "Tata ulang Menu Editor lebih ringkas & rapi (8 pilar utama: Edit, Audio, Teks, Overlay, Efek, Warna, Stiker, Kanvas).",
+    "Teks Pro: Rata Kiri/Tengah/Kanan, 8 font bawaan baru, Duplikat Teks, dan Simpan Preset Gaya Teks.",
+    "Preset 3D LUT (.cube) Online sebagai layer overlay timeline (sinkron per-frame Preview & Ekspor) + Pustaka SFX Online.",
+    "Duplikat Proyek, 2 track audio simultan di preview, dan perbaikan chaining Pre-Render klip utama."
+  ]
   "feedbackEndpointUrl": "https://script.google.com/macros/s/AKfycbyBhLZ8aj5_cd56ngIE9oEYuhxG1trHMCAXdImk8AH2bDrz_N1usWfAXjsShkmeBkStdg/exec",
   "donationEndpointUrl": "https://script.google.com/macros/s/AKfycbwS-car74y_LsyoNHeAMlFg-ATo2pj9PjsyJY19sNfQDyaAQsLTdXK9IPWKVGojcybN9g/exec",
   "showDonationButton": true
