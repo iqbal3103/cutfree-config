@@ -11,21 +11,20 @@
   "tiktokUrl": "",
   "youtubeUrl": "",
   "donateUrl": "",
-   "latestVersion": "0.1-beta",
-  "latestVersionCode": 32,
-  "minRequiredVersion": "0.1-beta",
+  "latestVersion": "0.2",
+  "latestVersionCode": 33,
+  "minRequiredVersion": "0.2",
   "updateUrl": "https://cutfree.my.id",
-  "vpsDownloadUrl": "",
+  "vpsDownloadUrl": "https://cutfree.my.id/downloads/CutFree-v0.2-release.apk",
   "driveUrl": "https://drive.google.com/drive/folders/1DZCmrTSt4POBYxDWdArTqE7wIEWo3Cqs?usp=sharing",
   "playStoreUrl": "",
-  "changelogHighlights": [
-    "Akses Penuh Aset Lokal: Impor Font (.ttf/.otf), Impor 3D LUT (.cube), Koleksi SFX Saya, serta Impor & Ekspor subtitle (.srt).",
-    "Tata ulang Menu Editor lebih ringkas & rapi (8 pilar utama: Edit, Audio, Teks, Overlay, Efek, Warna, Stiker, Kanvas).",
-    "Teks Pro: Rata Kiri/Tengah/Kanan, 8 font bawaan baru, Duplikat Teks, dan Simpan Preset Gaya Teks.",
-    "Preset 3D LUT (.cube) Online sebagai layer overlay timeline (sinkron per-frame Preview & Ekspor) + Pustaka SFX Online.",
-    "Duplikat Proyek, 2 track audio simultan di preview, dan perbaikan chaining Pre-Render klip utama."
-  ]
-  "feedbackEndpointUrl": "https://script.google.com/macros/s/AKfycbyBhLZ8aj5_cd56ngIE9oEYuhxG1trHMCAXdImk8AH2bDrz_N1usWfAXjsShkmeBkStdg/exec",
   "donationEndpointUrl": "https://cutfree.my.id/api/fintar",
+  "donorDisplayDays": 10,
+  "remoteChangelog": [
+    "Peningkatan sinkronisasi sistem & verifikasi real-time yang lebih cepat dan responsif saat kembali ke aplikasi.",
+    "Akses Penuh Aset Lokal: Impor Font (.ttf/.otf), Impor 3D LUT (.cube), Koleksi SFX Saya, serta Impor & Ekspor subtitle (.srt).",
+    "Penataan ulang Menu Editor lebih ringkas & terkelompok (8 pilar utama: Edit, Audio, Teks, Overlay, Efek, Warna, Stiker, Kanvas)."
+  ],
+  "feedbackEndpointUrl": "https://script.google.com/macros/s/AKfycbyBhLZ8aj5_cd56ngIE9oEYuhxG1trHMCAXdImk8AH2bDrz_N1usWfAXjsShkmeBkStdg/exec",
   "showDonationButton": true
 }
