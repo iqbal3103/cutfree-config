@@ -20,7 +20,12 @@
   "playStoreUrl": "",
   "donationEndpointUrl": "https://cutfree.my.id/api/fintar",
   "donorDisplayDays": 10,
-  "remoteChangelog": [],
+  "remoteChangelog": [
+    "Notifikasi instan real-time (FCM) untuk pengumuman, balasan langsung dari developer, dan info update aplikasi.",
+    "Peningkatan ketajaman bitrate ekspor video 720p/1080p serta penghapusan border tepi pada overlay video.",
+    "Penyempurnaan drag posisi overlay pada timeline dan peningkatan stabilitas editor secara keseluruhan.",
+    "Dukungan penuh aset lokal (Font .ttf/.otf, 3D LUT .cube, SFX, & subtitle .srt) plus Auto-Caption AI Base/Small."
+  ],
   "feedbackEndpointUrl": "https://script.google.com/macros/s/AKfycbyBhLZ8aj5_cd56ngIE9oEYuhxG1trHMCAXdImk8AH2bDrz_N1usWfAXjsShkmeBkStdg/exec",
   "showDonationButton": true
 }
