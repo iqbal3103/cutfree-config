@@ -20,11 +20,7 @@
   "playStoreUrl": "",
   "donationEndpointUrl": "https://cutfree.my.id/api/fintar",
   "donorDisplayDays": 10,
-  "remoteChangelog": [
-    "Peningkatan sinkronisasi sistem & verifikasi real-time yang lebih cepat dan responsif saat kembali ke aplikasi.",
-    "Akses Penuh Aset Lokal: Impor Font (.ttf/.otf), Impor 3D LUT (.cube), Koleksi SFX Saya, serta Impor & Ekspor subtitle (.srt).",
-    "Penataan ulang Menu Editor lebih ringkas & terkelompok (8 pilar utama: Edit, Audio, Teks, Overlay, Efek, Warna, Stiker, Kanvas)."
-  ],
+  "remoteChangelog": [],
   "feedbackEndpointUrl": "https://script.google.com/macros/s/AKfycbyBhLZ8aj5_cd56ngIE9oEYuhxG1trHMCAXdImk8AH2bDrz_N1usWfAXjsShkmeBkStdg/exec",
   "showDonationButton": true
 }
