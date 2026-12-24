@@ -27,5 +27,5 @@
     "Dukungan penuh aset lokal (Font .ttf/.otf, 3D LUT .cube, SFX, & subtitle .srt) plus Auto-Caption AI Base/Small."
   ],
   "feedbackEndpointUrl": "https://script.google.com/macros/s/AKfycbyBhLZ8aj5_cd56ngIE9oEYuhxG1trHMCAXdImk8AH2bDrz_N1usWfAXjsShkmeBkStdg/exec",
-  "showDonationButton": true
+  "showDonationButton": false
 }
